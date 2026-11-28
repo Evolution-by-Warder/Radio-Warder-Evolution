@@ -2,5 +2,39 @@
   "schema": 1,
   "product": "Warder Radio",
   "channel": "stable",
-  "release": null
+  "release": {
+    "version": "0.2.5",
+    "tag": "warder-radio-v0.2.5",
+    "url": "https://github.com/Evolution-by-Warder/Radio-Warder-Evolution/releases/download/warder-radio-v0.2.5/enigma2-plugin-extensions-radio-warder-evolution_0.2.5_all.ipk",
+    "sha256": "7f224d75dfbfd820c849e378c8e10a5ef6d43d59ba8ea3f605724a94289494eb",
+    "warder_signature": {
+      "manifest_b64": "eyJiYWxpayI6ImVuaWdtYTItcGx1Z2luLWV4dGVuc2lvbnMtcmFkaW8td2FyZGVyLWV2b2x1dGlvbiIsImNvbW1pdCI6ImE0NTVkYTRhMDZhMjdlYzY5ODcwY2FhNmQzZTg4MWM5ZDk5OTNjYTkiLCJrYW5hbCI6InN0YWJsZSIsInByb2pla3QiOiJFdm9sdXRpb24tYnktV2FyZGVyL1JhZGlvLVdhcmRlci1Fdm9sdXRpb24iLCJzY2hlbWEiOjEsInNoYTI1NiI6IjdmMjI0ZDc1ZGZiZmQ4MjBjODQ5ZTM3OGM4ZTEwYTVlZjZkNDNkNTliYThlYTNmNjA1NzI0YTk0Mjg5NDk0ZWIiLCJ2ZXJ6aWEiOiIwLjIuNSIsInZlcnppYV9iYWxpa2EiOiIwLjIuNS0xIn0K",
+      "podpis_b64": "X6BXQ8VWFMGdf8Rp0NcpEMpV9MtFJTIw3VE2ZvVsDjbn11mCCWQNOL5zNVRcLA79x3T+os17Q2Z6bv09ZPopCA=="
+    },
+    "bytes": 10616772,
+    "notes": "Fixed compatibility with MIPS32 receivers.",
+    "notes_i18n": {
+      "al": "U korrigjua përputhshmëria me marrësit MIPS32.",
+      "cs": "Opravena kompatibilita s přijímači MIPS32.",
+      "de": "Kompatibilität mit MIPS32-Receivern korrigiert.",
+      "el": "Διορθώθηκε η συμβατότητα με δέκτες MIPS32.",
+      "en": "Fixed compatibility with MIPS32 receivers.",
+      "es": "Se corrigió la compatibilidad con receptores MIPS32.",
+      "et": "Parandatud ühilduvus MIPS32 vastuvõtjatega.",
+      "fa": "سازگاری با گیرنده‌های MIPS32 اصلاح شد.",
+      "fr": "Compatibilité avec les récepteurs MIPS32 corrigée.",
+      "hu": "Javult az MIPS32 vevőkkel való kompatibilitás.",
+      "it": "Corretta la compatibilità con i ricevitori MIPS32.",
+      "lt": "Pataisytas suderinamumas su MIPS32 imtuvais.",
+      "nl": "Compatibiliteit met MIPS32-ontvangers hersteld.",
+      "pl": "Poprawiono zgodność z odbiornikami MIPS32.",
+      "pt": "Corrigida a compatibilidade com recetores MIPS32.",
+      "ro": "A fost corectată compatibilitatea cu receptoarele MIPS32.",
+      "ru": "Исправлена совместимость с приёмниками MIPS32.",
+      "sk": "Opravená kompatibilita s prijímačmi MIPS32.",
+      "tr": "MIPS32 alıcılarıyla uyumluluk düzeltildi.",
+      "uk": "Виправлено сумісність із приймачами MIPS32.",
+      "zh": "已修复与 MIPS32 接收机的兼容性。"
+    }
+  }
 }
