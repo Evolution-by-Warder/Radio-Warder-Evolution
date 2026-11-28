@@ -3,22 +3,22 @@
   "product": "Warder Radio",
   "channel": "stable",
   "release": {
-    "version": "0.2.11",
-    "tag": "warder-radio-v0.2.11",
-    "url": "https://github.com/Evolution-by-Warder/Radio-Warder-Evolution/releases/download/warder-radio-v0.2.11/enigma2-plugin-extensions-radio-warder-evolution_0.2.11_all.ipk",
-    "sha256": "56f752d470fc0162d5866b1fe509197a0bd7bf25e2b4c7527572462eb07e049a",
+    "version": "0.2.15",
+    "tag": "warder-radio-v0.2.15",
+    "url": "https://github.com/Evolution-by-Warder/Radio-Warder-Evolution/releases/download/warder-radio-v0.2.15/enigma2-plugin-extensions-radio-warder-evolution_0.2.15_all.ipk",
+    "sha256": "6d76be484e70efe2786c3b8c353b34f83da9711cb101a39808dc1ea95fe50536",
     "warder_signature": {
-      "manifest_b64": "eyJiYWxpayI6ImVuaWdtYTItcGx1Z2luLWV4dGVuc2lvbnMtcmFkaW8td2FyZGVyLWV2b2x1dGlvbiIsImNvbW1pdCI6ImFiMjczOWRkNTg3NGVlMjM1NzQwNzA1NjBiYWY3Y2Q1YmEwNGZiM2QiLCJrYW5hbCI6InN0YWJsZSIsInByb2pla3QiOiJFdm9sdXRpb24tYnktV2FyZGVyL1JhZGlvLVdhcmRlci1Fdm9sdXRpb24iLCJzY2hlbWEiOjEsInNoYTI1NiI6IjU2Zjc1MmQ0NzBmYzAxNjJkNTg2NmIxZmU1MDkxOTdhMGJkN2JmMjVlMmI0Yzc1Mjc1NzI0NjJlYjA3ZTA0OWEiLCJ2ZXJ6aWEiOiIwLjIuMTEiLCJ2ZXJ6aWFfYmFsaWthIjoiMC4yLjExLTEifQo=",
-      "podpis_b64": "FELkILNcpjJLVP4LldobqiXXmAtbqNSQf7sNjyjCowCLre+BSwRDpzcs5eJ/uPN3A67oKETQMu9kaue/eH8LDg=="
+      "manifest_b64": "eyJiYWxpayI6ImVuaWdtYTItcGx1Z2luLWV4dGVuc2lvbnMtcmFkaW8td2FyZGVyLWV2b2x1dGlvbiIsImNvbW1pdCI6ImFiOTA3ZGU3ZDdhODRhY2EyMGIxMDE2ZGY4YjU4OTkyOWQ3NDAxMDQiLCJrYW5hbCI6InN0YWJsZSIsInByb2pla3QiOiJFdm9sdXRpb24tYnktV2FyZGVyL1JhZGlvLVdhcmRlci1Fdm9sdXRpb24iLCJzY2hlbWEiOjEsInNoYTI1NiI6IjZkNzZiZTQ4NGU3MGVmZTI3ODZjM2I4YzM1M2IzNGY4M2RhOTcxMWNiMTAxYTM5ODA4ZGMxZWE5NWZlNTA1MzYiLCJ2ZXJ6aWEiOiIwLjIuMTUiLCJ2ZXJ6aWFfYmFsaWthIjoiMC4yLjE1LTEifQo=",
+      "podpis_b64": "GiY46HVutX+zZPHo1EZXMyrsKKGu4cwiAvTwGN3eyu+qmG5R5H7RS16j46ZIl0hJjZp7MI+jT24seAZ887XGAw=="
     },
-    "bytes": 13356324,
-    "notes": "Version verified on physical receivers.",
+    "bytes": 7311634,
+    "notes": "Warder Simple with a smaller universal package.",
     "notes_i18n": {
       "al": "Version i verifikuar në marrës fizikë.",
       "cs": "Verze ověřená na fyzických přijímačích.",
-      "de": "Auf realen Receivern geprüfte Version.",
+      "de": "Warder Simple mit kleinerem Universalpaket.",
       "el": "Έκδοση που δοκιμάστηκε σε πραγματικούς δέκτες.",
-      "en": "Version verified on physical receivers.",
+      "en": "Warder Simple with a smaller universal package.",
       "es": "Versión verificada en receptores físicos.",
       "et": "Füüsilistel vastuvõtjatel kontrollitud versioon.",
       "fa": "نسخهٔ آزمایش‌شده روی گیرنده‌های واقعی.",
@@ -30,8 +30,8 @@
       "pl": "Wersja sprawdzona na fizycznych odbiornikach.",
       "pt": "Versão verificada em recetores físicos.",
       "ro": "Versiune verificată pe receptoare fizice.",
-      "ru": "Версия проверена на физических ресиверах.",
-      "sk": "Verzia overená na fyzických prijímačoch. Zodpovedajúci zdroj GPL je súčasťou vydávacích podkladov.",
+      "ru": "Warder Simple с уменьшенным универсальным пакетом.",
+      "sk": "Warder Simple s menším univerzálnym balíkom.",
       "tr": "Fiziksel alıcılarda doğrulanmış sürüm.",
       "uk": "Версію перевірено на фізичних приймачах.",
       "zh": "此版本已在实体接收机上验证。"
